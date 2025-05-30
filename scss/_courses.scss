@@ -1,3 +1,13 @@
+/* Assuming these variables are defined in styles.css */
+$white: #ffffff;
+$primary: #007bff; /* Bootstrap primary color */
+$primary-dark: #0056b3; /* Darker shade for hover */
+$gray: #6c757d; /* Bootstrap secondary color */
+$light-gray: #f8f9fa; /* Bootstrap light gray */
+$shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+$transition: all 0.3s ease;
+
+/* Courses Grid */
 .courses-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -64,5 +74,25 @@
 
     &:hover {
         gap: 8px;
+    }
+}
+
+.courses-btn-container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.course-btn {
+    background-color: $primary;
+    color: $white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: $transition;
+
+    &:hover {
+        background-color: $primary-dark;
     }
 }

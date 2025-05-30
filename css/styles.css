@@ -651,6 +651,12 @@ nav {
   margin-bottom: 15px;
 }
 
+/* Assuming these variables are defined in styles.css */
+/* Bootstrap primary color */
+/* Darker shade for hover */
+/* Bootstrap secondary color */
+/* Bootstrap light gray */
+/* Courses Grid */
 .courses-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -666,7 +672,7 @@ nav {
   background-color: #ffffff;
   border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 .course-card:hover {
@@ -676,7 +682,7 @@ nav {
 
 .course-image {
   height: 180px;
-  background-color: #e5e7eb;
+  background-color: #f8f9fa;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -688,7 +694,7 @@ nav {
 }
 
 .course-level {
-  color: #4f46e5;
+  color: #007bff;
   font-weight: 600;
   font-size: 0.9rem;
   text-transform: uppercase;
@@ -702,12 +708,12 @@ nav {
 }
 
 .course-content p {
-  color: #6b7280;
+  color: #6c757d;
   margin-bottom: 15px;
 }
 
 .course-link {
-  color: #4f46e5;
+  color: #007bff;
   font-weight: 600;
   text-decoration: none;
   display: inline-flex;
@@ -717,6 +723,25 @@ nav {
 }
 .course-link:hover {
   gap: 8px;
+}
+
+.courses-btn-container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.course-btn {
+  background-color: #007bff;
+  color: #ffffff;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.course-btn:hover {
+  background-color: #0056b3;
 }
 
 footer {
