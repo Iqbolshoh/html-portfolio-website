@@ -1,0 +1,122 @@
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+    @media (min-width: 992px) {
+        flex-direction: row;
+    }
+}
+
+.contact-form {
+    flex: 1;
+}
+
+.contact-info {
+    flex: 1;
+}
+
+.form-group {
+    margin-bottom: 20px;
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 500;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        padding: 12px 15px;
+        border: 1px solid $light-gray;
+        border-radius: 8px;
+        font-family: $font-family;
+        font-size: 1rem;
+        transition: $transition;
+
+        &:focus {
+            outline: none;
+            border-color: $primary;
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+        }
+    }
+
+    textarea {
+        min-height: 150px;
+        resize: vertical;
+    }
+}
+
+.submit-btn {
+    @include btn;
+    width: 100%;
+    background-color: $primary;
+    color: $white;
+    padding: 14px;
+    border-radius: 8px;
+
+    &:hover {
+        background-color: $primary-dark;
+    }
+}
+
+.contact-info-card {
+    background-color: $light-gray;
+    padding: 30px;
+    border-radius: 10px;
+    height: 100%;
+}
+
+.social-links {
+    margin-bottom: 30px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    padding: 12px 0;
+    color: $dark;
+    text-decoration: none;
+    transition: $transition;
+
+    &:hover {
+        color: $primary;
+    }
+
+    i {
+        font-size: 1.5rem;
+        width: 40px;
+    }
+}
+
+.address {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+
+    i {
+        font-size: 1.5rem;
+        color: #ef4444;
+        margin-right: 15px;
+        margin-top: 5px;
+    }
+}
+
+.map-container {
+    height: 250px;
+    background-color: $light-gray;
+    border-radius: 10px;
+    border: 1px solid $light-gray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: $gray;
+
+    i {
+        font-size: 3rem;
+        color: #ef4444;
+        margin-bottom: 15px;
+    }
+}

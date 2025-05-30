@@ -1,0 +1,105 @@
+.projects-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border-radius: 50px;
+  background-color: $white;
+  color: $dark;
+  border: none;
+  cursor: pointer;
+  transition: $transition;
+  font-weight: 500;
+
+  &.active,
+  &:hover {
+    background-color: $primary;
+    color: $white;
+  }
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: 992px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.project-card {
+  background-color: $white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: $shadow;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.project-image {
+  height: 200px;
+  background-color: $light-gray;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  color: $gray;
+}
+
+.project-content {
+  padding: 20px;
+
+  h3 {
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+  }
+
+  p {
+    color: $gray;
+    margin-bottom: 15px;
+  }
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.project-tag {
+  background-color: $light-gray;
+  color: $primary;
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.project-link {
+  color: $primary;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: $transition;
+
+  &:hover {
+    gap: 8px;
+  }
+}
