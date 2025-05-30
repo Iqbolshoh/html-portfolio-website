@@ -4,62 +4,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kurslar - Iqbolshoh</title>
+    <title>Kurslar | Iqbolshoh</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
-
-    <!-- Navigation -->
-    <nav>
-        <div class="container nav-container">
-            <div class="logo">Iqbolshoh</div>
-            <div class="nav-links">
-                <a href="index.html">Bosh sahifa</a>
-                <a href="about.html">Men haqimda</a>
-                <a href="portfolio.html">Loyihalar</a>
-                <a href="skills.html">Ko'nikmalar</a>
-                <a href="blog.html">Blog</a>
-                <a href="contact.html">Bog'lanish</a>
-                <a href="courses.html">Kurslar</a>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Iqbolshoh</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Bosh sahifa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Men haqimda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Loyihalar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="skills.html">Ko'nikmalar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Bog'lanish</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="courses.html">Kurslar</a></li>
+                </ul>
             </div>
-            <button class="mobile-menu-btn">☰</button>
         </div>
     </nav>
 
-    <!-- Courses Section -->
-    <section id="courses" class="courses py-5">
+    <!-- Courses -->
+    <section class="py-5">
         <div class="container">
-            <h2 class="text-center mb-4">Onlayn Kurslarim 🎓</h2>
+            <h2 class="text-center mb-5">🎓 Onlayn Kurslarim</h2>
             <div class="row g-4">
+                <!-- Laravel -->
                 <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 shadow-sm">
+                    <div class="card h-100 border-0 shadow-sm">
                         <div class="card-body">
-                            <h5 class="card-title">Laravel 12 Dasturlash</h5>
-                            <p class="card-text">0 dan professional darajagacha Laravel framework yordamida web sayt
-                                yaratishni o'rganing.</p>
-                            <a href="#" class="btn btn-primary">Ro'yxatdan o'tish</a>
+                            <h5 class="card-title">🚀 Laravel 12 Dasturlash</h5>
+                            <p class="card-text">Laravel framework yordamida real web ilovalarni yaratishni 0 dan
+                                o‘rganing.</p>
+                            <a href="#" class="btn btn-outline-primary w-100">Ro‘yxatdan o‘tish</a>
                         </div>
                     </div>
                 </div>
+                <!-- React -->
                 <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 shadow-sm">
+                    <div class="card h-100 border-0 shadow-sm">
                         <div class="card-body">
-                            <h5 class="card-title">React bilan Frontend</h5>
-                            <p class="card-text">Modern frontend texnologiyalarini React.js asosida chuqur o'rganing.
-                            </p>
-                            <a href="#" class="btn btn-primary">Ro'yxatdan o'tish</a>
+                            <h5 class="card-title">⚛️ React bilan Frontend</h5>
+                            <p class="card-text">Modern komponentlar bilan UI yaratishni chuqur o‘rganing.</p>
+                            <a href="#" class="btn btn-outline-primary w-100">Ro‘yxatdan o‘tish</a>
                         </div>
                     </div>
                 </div>
+                <!-- C++ -->
                 <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 shadow-sm">
+                    <div class="card h-100 border-0 shadow-sm">
                         <div class="card-body">
-                            <h5 class="card-title">C++ Dasturlash Asoslari</h5>
-                            <p class="card-text">Algoritmlarni chuqur tushunish va mustahkamlash uchun C++ kursi.</p>
-                            <a href="#" class="btn btn-primary">Ro'yxatdan o'tish</a>
+                            <h5 class="card-title">💡 C++ Dasturlash Asoslari</h5>
+                            <p class="card-text">Algoritm va logikani mustahkamlash uchun professional yo‘l.</p>
+                            <a href="#" class="btn btn-outline-primary w-100">Ro‘yxatdan o‘tish</a>
                         </div>
                     </div>
                 </div>
@@ -68,28 +73,21 @@
     </section>
 
     <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-container">
-                <div class="footer-info">
-                    <h2>Iqbolshoh</h2>
-                    <p>Full-Stack Developer</p>
-                </div>
-                <div class="footer-social">
-                    <a href="https://github.com/iqbolshoh"><i class="fab fa-github"></i></a>
-                    <a href="https://linkedin.com/in/iqbolshoh"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://instagram.com/iqbolshoh_dev"><i class="fab fa-instagram"></i></a>
-                    <a href="https://t.me/iqbolshoh"><i class="fab fa-telegram"></i></a>
-                </div>
+    <footer class="bg-dark text-white mt-5 py-4">
+        <div class="container text-center">
+            <h4>Iqbolshoh</h4>
+            <p>Full-Stack Developer</p>
+            <div class="d-flex justify-content-center gap-3 mb-3">
+                <a href="https://github.com/iqbolshoh" class="text-white"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/iqbolshoh" class="text-white"><i class="fab fa-linkedin"></i></a>
+                <a href="https://instagram.com/iqbolshoh_dev" class="text-white"><i class="fab fa-instagram"></i></a>
+                <a href="https://t.me/iqbolshoh" class="text-white"><i class="fab fa-telegram"></i></a>
             </div>
-            <div class="footer-bottom">
-                <p>© 2023 Iqbolshoh. Barcha huquqlar himoyalangan.</p>
-            </div>
+            <small>© 2025 Iqbolshoh. Barcha huquqlar himoyalangan.</small>
         </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/script.js"></script>
 </body>
 
 </html>
