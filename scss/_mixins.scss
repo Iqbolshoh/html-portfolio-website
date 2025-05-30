@@ -8,23 +8,25 @@
     transition: $transition;
     text-decoration: none;
     border: none;
-  }
-  
-  @mixin btn-primary {
+}
+
+@mixin btn-primary {
     background-color: $white;
     color: $primary;
     box-shadow: $shadow;
+
     &:hover {
-      background-color: $light-gray;
+        background-color: $light-gray;
     }
-  }
-  
-  @mixin btn-outline {
+}
+
+@mixin btn-outline {
     background-color: transparent;
     border: 2px solid $white;
     color: $white;
+
     &:hover {
-      background-color: $white;
-      color: $primary;
+        background-color: $white;
+        color: $primary;
     }
-  }
+}
