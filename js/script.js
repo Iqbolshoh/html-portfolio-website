@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       const name = document.getElementById('name').value.trim();
       if (status) {
-        status.textContent = `Xabaringiz uchun rahmat, ${name}! Tez orada siz bilan bog'lanamiz.`;
+        status.textContent = `Xabaringiz uçun rahmat, ${name}! Tez orada siz bilan boğlanamiz.`;
         status.hidden = false;
       }
       contactForm.reset();
