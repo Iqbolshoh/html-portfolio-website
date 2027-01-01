@@ -1,0 +1,12 @@
+# Dependencies (e.g. a local Sass install)
+node_modules/
+
+# Sass cache
+.sass-cache/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
