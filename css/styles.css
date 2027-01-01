@@ -9,6 +9,13 @@ body {
   background-color: #f9fafb;
   color: #1f2937;
   line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body > footer {
+  margin-top: auto;
 }
 
 .container {
@@ -107,6 +114,9 @@ nav {
   padding-bottom: 80px;
   background: linear-gradient(135deg, #4f46e5, #7c3aed);
   color: #ffffff;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
 }
 
 .hero-content {
