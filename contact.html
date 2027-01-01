@@ -25,7 +25,7 @@
                 <a href="contact.html">Bog'lanish</a>
                 <a href="courses.html">Kurslar</a>
             </div>
-            <button class="mobile-menu-btn">☰</button>
+            <button class="mobile-menu-btn" type="button" aria-label="Menu" aria-expanded="false">☰</button>
         </div>
     </nav>
 
@@ -35,21 +35,22 @@
             <h2 class="text-center mb-4">Men bilan bog‘laning</h2>
             <div class="row justify-content-center">
                 <div class="col-md-8">
-                    <form>
+                    <form id="contact-form">
                         <div class="mb-3">
                             <label for="name" class="form-label">Ismingiz</label>
-                            <input type="text" class="form-control" id="name" placeholder="Ismingizni yozing">
+                            <input type="text" class="form-control" id="name" name="name" required placeholder="Ismingizni yozing">
                         </div>
                         <div class="mb-3">
                             <label for="email" class="form-label">Email manzilingiz</label>
-                            <input type="email" class="form-control" id="email" placeholder="Emailingizni kiriting">
+                            <input type="email" class="form-control" id="email" name="email" required placeholder="Emailingizni kiriting">
                         </div>
                         <div class="mb-3">
                             <label for="message" class="form-label">Xabar</label>
-                            <textarea class="form-control" id="message" rows="5"
+                            <textarea class="form-control" id="message" name="message" required rows="5"
                                 placeholder="Xabaringizni yozing..."></textarea>
                         </div>
                         <button type="submit" class="btn btn-primary w-100">Yuborish</button>
+                        <p id="contact-status" class="alert alert-success mt-3 mb-0" role="status" hidden></p>
                     </form>
                 </div>
             </div>
@@ -65,10 +66,10 @@
                     <p>Full-Stack Developer</p>
                 </div>
                 <div class="footer-social">
-                    <a href="https://github.com/iqbolshoh"><i class="fab fa-github"></i></a>
-                    <a href="https://linkedin.com/in/iqbolshoh"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://instagram.com/iqbolshoh_dev"><i class="fab fa-instagram"></i></a>
-                    <a href="https://t.me/iqbolshoh"><i class="fab fa-telegram"></i></a>
+                    <a href="https://github.com/iqbolshoh" aria-label="GitHub" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/iqbolshoh" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://instagram.com/iqbolshoh.dev" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+                    <a href="https://t.me/+998997799333" aria-label="Telegram" target="_blank" rel="noopener"><i class="fab fa-telegram"></i></a>
                 </div>
             </div>
             <div class="footer-bottom">
